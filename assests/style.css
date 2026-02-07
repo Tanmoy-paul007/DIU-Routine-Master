@@ -1,0 +1,6 @@
+
+/* assets/style.css */
+body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial; }
+.table th, .table td { vertical-align: middle; }
+.container { max-width: 1000px; }
+.day-tabs .btn { min-width: 54px; }
